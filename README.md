@@ -51,5 +51,5 @@ Mục tiêu: so sánh người bán dựa trên tổng doanh thu và số lượ
 Mục tiêu: đếm số lượng đơn hàng thông qua trạng thái
 
 ## Cấu trúc thư mục
-![alt text](image-24.png)
+![alt text](image/image-24.png)
 
